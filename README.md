@@ -2,32 +2,21 @@
 
 ### DevOps | Cloud Infrastructure | AWS | Terraform | Linux
 
-I enjoy solving problems, understanding how systems work, and building infrastructure that is reliable, scalable and maintainable.
+## About Me
 
-For me, one of the most rewarding parts of DevOps is troubleshooting an issue, digging through documentation, testing different approaches and finally finding the solution. Every problem solved is another opportunity to learn and improve.
+I'm focused on building reliable and scalable systems, with an interest in cloud infrastructure, automation and solving technical problems.
 
-I'm particularly interested in automating repetitive tasks, designing cloud infrastructure and understanding how different components come together to support real business requirements.
+### I enjoy:
 
----
+troubleshooting issues and learning through the process
 
-### What I enjoy
+automating repetitive tasks and improving how things work
 
-- Troubleshooting complex problems and learning from the process.
-- Automating manual and repetitive tasks.
-- Designing reliable and scalable infrastructure.
-- Understanding how systems connect, communicate and operate.
-- Finding practical solutions to technical and business challenges.
+designing infrastructure that's secure, reliable and maintainable
 
-### What I'm focused on
+### Fun fact:
+When I'm away from the terminal, you'll probably find me hiking, camping, exploring nature or occasionally horse riding. 🌿
 
-Building reliable, scalable and maintainable cloud infrastructure, with an emphasis on:
-
-- Cloud infrastructure and architecture
-- Infrastructure as Code
-- Containerisation and orchestration
-- Automation and CI/CD
-- Linux and networking
-- Monitoring, reliability and security
 
 ### Featured Project
 
@@ -57,11 +46,6 @@ The project brings together cloud networking, containerisation, infrastructure a
 
 [![My Skills](https://skillicons.dev/icons?i=git,github,githubactions)](https://skillicons.dev)
 
----
-
-### Beyond the Terminal 🌿
-
-When I'm away from the screen, I enjoy getting outdoors. Whether it's hiking, camping, spending time in nature or going horse riding, I like having a reason to switch off from technology and explore.
 
 ---
 
